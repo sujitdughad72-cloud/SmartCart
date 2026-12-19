@@ -50,6 +50,7 @@ How AI search works
 5. Relevant product IDs are used to retrieve current product details from PostgreSQL.
 For the shopping assistant, retrieved product information is supplied to the chat model as context.
 Project Structure
+
 SmartCart/
 ├── e-com/                  # Spring Boot backend
 │   ├── src/main/

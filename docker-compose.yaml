@@ -1,0 +1,15 @@
+services:
+  pgvector:
+    image: pgvector/pgvector:pg17
+    container_name: ecom-pgvector
+    environment:
+      POSTGRES_DB: ecom_vectors
+      POSTGRES_USER: postgres
+      POSTGRES_PASSWORD: postgres
+    ports:
+      - "5436:5432"
+    volumes:
+      - ecom_vector_data:/var/lib/postgresql/data
+
+volumes:
+  ecom_vector_data:
